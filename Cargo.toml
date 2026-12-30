@@ -1,0 +1,10 @@
+[package]
+name = "appsweep"
+version = "0.1.0"
+edition = "2021"
+description = "Safe, preview-first app uninstaller for macOS"
+license = "MIT"
+
+[dependencies]
+plist = "1"
+trash = "5"
